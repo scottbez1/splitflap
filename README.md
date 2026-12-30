@@ -285,6 +285,8 @@ for easy SMD/THT assembly
 to validate data integrity up and down the whole chain
 * Module order goes from right-to-left since this is intended to be installed and accessed from *behind* the modules
 
+On the [Chainlink Driver v1.1 layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fscottbez1%2Fsplitflap%2Fblob%2Fmaster%2Felectronics%2FchainlinkDriver%2FchainlinkDriver.kicad_pcb&view=pcb), the motor and sensor headers for each module have different reference numbers. From right to left, the pairs (motor/sensor) are **A** J3/J8, **B** J5/J9, **C** J6/J10, **D** J7/J11, **E** J12/J14 and **F** J13/J15.
+
 Chainlink Driver boards are [available mostly-assembled in the Bezek Labs store](https://bezeklabs.etsy.com/listing/1123280069/splitflap-chainlink-driver-v11),
 and come with the additional connectors and ribbon cables you'll need. Purchases support continued development of this project.
 
